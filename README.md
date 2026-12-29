@@ -2,7 +2,7 @@
 
 A responsive corporate filing intelligence dashboard that transforms raw Indian company filings into a transparent, auditable company story — without hiding messy real-world data quality issues or inventing missing facts.
 
-> **Live Deployment:** _[Add deployed URL here after publishing]_  
+> **Live Deployment:** [https://filesure-company-story-lyart.vercel.app](https://filesure-company-story-lyart.vercel.app)  
 > **Fictional Dataset Disclaimer:** All company details and financial figures in [`public/data/filings.json`](./public/data/filings.json) are completely fictional (`"This company and every figure are made up."`). This application does **not** independently verify Ministry of Corporate Affairs (MCA) records.
 
 ---
